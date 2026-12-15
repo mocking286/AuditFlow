@@ -1,4 +1,4 @@
-# JEAuditFlow 8.7.0
+# JEAuditFlow
 
 JEAuditFlow is a local-first audit workbench for **Automotive SPICE 4.0** assessments: scope planning, evidence parsing, item-by-item review, AI candidate findings, assessor confirmation, baselines, closure gating and report export.
 
